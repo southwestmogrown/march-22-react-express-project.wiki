@@ -41,8 +41,11 @@
 ## Messages Routes
 
 * GET `/messages/channels/:channelId` *Get all messages that belong to a channel*
+
 * POST `/messages` *Create a new message*
+
 * PUT `/messages/:messageId` *Update an existing message*
+
 * DELETE `/messages/messageId` *Delete an existing message*
 
 
