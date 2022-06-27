@@ -16,6 +16,8 @@
 
 * GET `/servers/:serverId` *Get a server by its id*
 
+* GET `/servers` *Get all servers*
+
 * POST `/servers` *Create a new server*
 
 * PUT `/servers/:serverId` *Update a server's attributes*
